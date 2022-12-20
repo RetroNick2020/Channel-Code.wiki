@@ -2,7 +2,7 @@ GW-BASIC ASM CODE NOTES
 
 Step 1
 Create Object (*.obj) Code in TASM - Parameter Passing is unique to GW-BASIC. 
-TASM NYCODE.ASM
+TASM MYCODE.ASM
 
 The same method does not work in Turbo Pascal even though you can link it
 Take a look at SetRGB/SetERGB and Mouse code to see format of parameter passing 
