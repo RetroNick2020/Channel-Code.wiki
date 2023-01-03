@@ -1,4 +1,4 @@
-When using the VARPTR function in GWBASIC it returns the address of the variable or array. Except for Strings, it returns the address of a 3 byte string descriptor. The get the address of the string we need to do some work
+When using the VARPTR function in GWBASIC it returns the address of the variable or array. Except for Strings, it returns the address of a 3 byte string descriptor. To get the address of the string we need to do some work
 
 N$="Nick"
 SA=VARPTR(N$)
