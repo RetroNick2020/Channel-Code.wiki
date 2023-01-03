@@ -30,7 +30,7 @@ print chr$(peek(smem%))   'increase the smem% variable to access the other lette
 
 and we can even change the string contents with poke
 
-poke smem%,ASC("K")  'this changes N$ fron Nick or Kick
+poke smem%,ASC("K")  'this changes N$ fron Nick to Kick
 
 oh wait there is an easier way - no there is no SADD function ib GWBASIC but there is VARPTR$  - notice the $ at the end - this is a different command
 
