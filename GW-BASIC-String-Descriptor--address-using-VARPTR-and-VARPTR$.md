@@ -1,9 +1,13 @@
 When using the VARPTR function in GWBASIC it returns the address of the variable or array. Except for Strings, it returns the address of a 3 byte string descriptor. To get the address of the string we need to do some work
 
 N$="Nick"
+
 SA=VARPTR(N$)
+
 PRINT PEEK(SA) 'the length of the string
+
 PRINT PEEK(SA+1) 'lower 8 bits of address
+
 PRINT PEEK(SA+2) 'higher 8 bits of address
 
 to compute string address we perform the following calculation
@@ -45,6 +49,7 @@ first character tells us what kind of variable it is
 second and third character tells us the string address. we need to compute it using the following code
 
 N$="Nick"
+
 smem%=CVI(RIGHT$(VARPTR%(N$), 2))
 
 once you have the string address you can perform the same peek/poke actions as the previous example
