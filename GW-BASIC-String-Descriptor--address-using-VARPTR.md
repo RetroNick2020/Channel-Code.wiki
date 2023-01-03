@@ -32,25 +32,3 @@ and we can even change the string contents with poke
 
 poke smem%,ASC("K")  'this changes N$ fron Nick to Kick
 
-oh wait there is an easier way - no there is no SADD function ib GWBASIC but there is VARPTR$  - notice the $ at the end - this is a different command
-
-sdesc$=VARPTR$(N$) 'we can get the 2 byte address info from this 3 character string return value using the VARPTR$ function
-
-first character tells us what kind of variable it is
-
-2 integer %
-
-3 string $
-
-4 single-precision !
-
-8 double precision #
-
-second and third character tells us the string address. we need to compute it using the following code
-
-N$="Nick"
-
-smem%=CVI(RIGHT$(VARPTR%(N$), 2))
-
-once you have the string address you can perform the same peek/poke actions as the previous example
-
