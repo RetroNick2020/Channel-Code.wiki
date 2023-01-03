@@ -20,7 +20,7 @@ Use EXE2BIN to convert *.EXE file to *.COM (could be other extension like *.BIN)
 
 if you are using Dosbox use the WATCOM EXE2BIN
 
-EXE2BIN NYCODE.EXE MYCODE.COM
+EXE2BIN MYCODE.EXE MYCODE.COM
 
 Step 4
 
