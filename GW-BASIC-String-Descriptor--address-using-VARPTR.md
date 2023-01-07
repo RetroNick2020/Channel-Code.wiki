@@ -30,5 +30,5 @@ print chr$(peek(smem%))   'increase the smem% variable to access the other lette
 
 and we can even change the string contents with poke
 
-poke smem%,ASC("K")  'this changes N$ fron Nick to Kick
+poke smem%,ASC("K")  'this changes N$ from Nick to Kick
 
